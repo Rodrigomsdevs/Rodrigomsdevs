@@ -36,11 +36,10 @@ Sou desenvolvedor Web apaixonado por criar soluções digitais funcionais e bem 
 ---
 
 ## 📊 Estatísticas do GitHub
-
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rodrigomsdevs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rodrigomsdevs&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="160" src="https://stats.programcx.cn/api?username=Rodrigomsdevs&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="160" src="https://stats.programcx.cn/api/top-langs?username=Rodrigomsdevs&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
